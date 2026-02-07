@@ -1,0 +1,46 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SpecFlowAI.Api", "SpecFlowAI.Api\SpecFlowAI.Api.csproj", "{E9C06AD2-0F5B-42E7-9E9D-FD51A4BC4205}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SpecFlowAI.Domain", "SpecFlowAI.Domain\SpecFlowAI.Domain.csproj", "{FBBD1B8C-ADE5-422E-B930-DEE560F250F5}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SpecFlowAI.Application", "SpecFlowAI.Application\SpecFlowAI.Application.csproj", "{9BFC64CC-533E-44C9-9A62-FE2FEA5071FF}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SpecFlowAI.Infrastructure", "SpecFlowAI.Infrastructure\SpecFlowAI.Infrastructure.csproj", "{BFD2FD00-AE65-47F8-B385-9DB095EFDF12}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SpecFlowAI.Tests", "SpecFlowAI.Tests\SpecFlowAI.Tests.csproj", "{BCBBEB86-2BCE-420A-9BB2-8A6F3B517D82}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{E9C06AD2-0F5B-42E7-9E9D-FD51A4BC4205}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{E9C06AD2-0F5B-42E7-9E9D-FD51A4BC4205}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{E9C06AD2-0F5B-42E7-9E9D-FD51A4BC4205}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{E9C06AD2-0F5B-42E7-9E9D-FD51A4BC4205}.Release|Any CPU.Build.0 = Release|Any CPU
+		{FBBD1B8C-ADE5-422E-B930-DEE560F250F5}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{FBBD1B8C-ADE5-422E-B930-DEE560F250F5}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{FBBD1B8C-ADE5-422E-B930-DEE560F250F5}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{FBBD1B8C-ADE5-422E-B930-DEE560F250F5}.Release|Any CPU.Build.0 = Release|Any CPU
+		{9BFC64CC-533E-44C9-9A62-FE2FEA5071FF}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{9BFC64CC-533E-44C9-9A62-FE2FEA5071FF}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{9BFC64CC-533E-44C9-9A62-FE2FEA5071FF}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{9BFC64CC-533E-44C9-9A62-FE2FEA5071FF}.Release|Any CPU.Build.0 = Release|Any CPU
+		{BFD2FD00-AE65-47F8-B385-9DB095EFDF12}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{BFD2FD00-AE65-47F8-B385-9DB095EFDF12}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{BFD2FD00-AE65-47F8-B385-9DB095EFDF12}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{BFD2FD00-AE65-47F8-B385-9DB095EFDF12}.Release|Any CPU.Build.0 = Release|Any CPU
+		{BCBBEB86-2BCE-420A-9BB2-8A6F3B517D82}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{BCBBEB86-2BCE-420A-9BB2-8A6F3B517D82}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{BCBBEB86-2BCE-420A-9BB2-8A6F3B517D82}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{BCBBEB86-2BCE-420A-9BB2-8A6F3B517D82}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
